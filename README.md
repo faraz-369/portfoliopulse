@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project has moved.** Current code: [faraz-369/portfolio-pulse](https://github.com/faraz-369/portfolio-pulse) · Live demo: [portfolio-pulse-sand.vercel.app](https://portfolio-pulse-sand.vercel.app)
+>
+> This repository is an earlier version and is no longer updated.
+
 # PortfolioPulse
 
 A standalone business-portfolio reporting platform demonstrating backend application engineering with FastAPI, PostgreSQL, SQLAlchemy 2, Alembic, CSV ingestion, deterministic KPIs, JWT authentication, role-based access control, and a Streamlit client.
